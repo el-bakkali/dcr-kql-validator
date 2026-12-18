@@ -65,7 +65,7 @@ depends on knowing your columns.
 | None | Syntax and operator checks only |
 
 Table schemas come from the
-[Azure Monitor table reference](https://github.com/MicrosoftDocs/azure-monitor-docs/tree/main/articles/azure-monitor/reference/tables),
+[Azure Monitor table reference](https://learn.microsoft.com/azure/azure-monitor/reference/tables-index),
 and the app links to the reference page for whichever table you pick. Only
 transformation-capable tables are listed, since the rest cannot be a destination anyway.
 

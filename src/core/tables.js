@@ -7,8 +7,7 @@
  */
 import indexData from "../data/tables-index.json";
 
-const DOC_BASE =
-  "https://github.com/MicrosoftDocs/azure-monitor-docs/blob/main/articles/azure-monitor/reference/tables";
+const DOC_BASE = "https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables";
 
 // [name, transform, api, basic, aux]
 const byLowerName = new Map(indexData.tables.map((row) => [row[0].toLowerCase(), row]));
@@ -60,7 +59,7 @@ export function tableDocUrl(name) {
   const table = findTable(name);
   if (!table) return null;
   // Page filenames are lowercase even though the table names are not.
-  return `${DOC_BASE}/${table.name.toLowerCase()}.md`;
+  return `${DOC_BASE}/${table.name.toLowerCase()}`;
 }
 
 export const tablesGenerated = indexData.generated;
